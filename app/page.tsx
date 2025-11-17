@@ -1,0 +1,19 @@
+'use client';
+
+import { Hero } from '@/components/sections/Hero';
+import { Features } from '@/components/sections/Features';
+import { Showcase } from '@/components/sections/Showcase';
+import { Stats } from '@/components/sections/Stats';
+import { CTA } from '@/components/sections/CTA';
+
+export default function Home() {
+  return (
+    <main className="min-h-screen bg-black">
+      <Hero />
+      <Features />
+      <Showcase />
+      <Stats />
+      <CTA />
+    </main>
+  );
+}
